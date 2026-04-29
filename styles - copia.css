@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Permanent+Marker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Permanent+Marker&family=Zen+Dots&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dongle&family=Quicksand:wght@600&display=swap');
+.menuSticky{
+            overflow: hidden;
+            top: 0px;
+            position: sticky;
+            height: 200px;
+            margin-bottom: -30px;
+        }
+        ul {
+            list-style-type: none;
+            overflow: hidden;
+            background-color: #7d3c00;
+        }
+ 
+        li {
+            float: left;
+        }
+ 
+        .opcion {
+            display: inline-block;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            text-decoration: none;
+        }
+ 
+        .dropbtn {
+            display: inline-block;
+            color: white;
+            text-align: center;
+            padding: 14px;
+            text-decoration: none;
+        }
+ 
+        .dropdown {
+            display: inline-block;
+        }
+ 
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #940b0b;
+            width: 10px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+ 
+        a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+        }
+ 
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+        #slideshow {
+        text-align: center;
+        overflow: hidden;
+        height: 510px;
+        width: 1177px;
+        margin-bottom: 80px;
+      }
+      
+      .slide-wrapper {
+        width: 7880px;
+        animation: slide 15s infinite ease-in-out;
+      }
+      
+      .imgCero img{
+        background-color: rgb(243, 193, 41);
+        /*Agregar background-image: url(); para añadir imágenes*/
+        float: left;
+        height: 510px;
+        width: 1177px;
+      }
+
+      .imgUno img{
+        background-color: rgb(216, 41, 243);
+        float: left;
+        height: 510px;
+        width: 1177px;
+      }
+      
+      .imgDos img{
+        background-color: coral;
+        float: left;
+        height: 510px;
+        width: 1177px;
+      }
+      
+      .imgTres img{
+        background-color: rgb(63, 99, 9);
+        float: left;
+        height: 510px;
+        width: 1177px;
+      }
+      
+      .imgCuatro img{
+        background-color: brown;
+        float: left;
+        height: 510px;
+        width: 1177px;
+      }
+
+      .imgCinco img{
+        background-color: rgb(107, 189, 100);
+        float: left;
+        height: 510px;
+        width: 1177px;
+      }
+      
+      @keyframes slide {
+        20% {margin-left: 0px;}
+
+        25% {margin-left: -1177px;}
+
+        30% {margin-left: -1177px;}
+
+        35% {margin-left: -2354px;}
+
+        40% {margin-left: -2354px;}
+
+        45% {margin-left: -3531px;}
+
+        50% {margin-left: -3531px;}
+
+        55% {margin-left: -4708px;}
+
+        60% {margin-left: -4708px;}
+
+        65% {margin-left: -5885px;}
+
+        70% {margin-left: -5885px;}
+      }
+       body{
+            margin: 40px;
+            padding: 0px;
+            background-color: rgba(255, 225, 189, 0.877);
+        }
+
+        h1{
+          text-align: center;
+          color: #0a6a90;
+          font-family: "Permanent Marker", cursive;
+          font-weight: 900;
+          font-style: normal;
+          padding-top: -800px;
+        }
+
+        h2{
+          text-align: center;
+          color: #523400;
+          font-family: "Permanent Marker", cursive;
+          font-weight: 800;
+          font-style: normal;
+          padding-top: 50px;
+        }
+
+        h3{
+          text-align: auto;
+          color: #000000;
+          padding-top: 40px;
+          font-family: "Zen Dots", sans-serif;
+          font-weight: 600;
+          font-style: normal;
+          padding-top: 70px;
+        }
+
+        .SerieH{
+          height: 250px;
+          width:1177px;
+          text-align: center;
+          font-family: "Quicksand", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 400;
+          font-style: normal;
+        }
+
+        .PersonajesIMG img{
+          width: 145px;
+          height: 195px;
+          position: left;
+        }
+
+        .Elementos{
+          background-color: #82a1b2;
+          height: 40px;
+          width: 180px;
+          margin-left: 50px;
+          margin-top: -18px;
+        }
+
+        .cubocontenedor1{
+          height: 120px;
+          width: 1177px;
+          background: #ffe13ac5;
+        }
+        .cubocontenedor2{
+          height: 100px;
+          width: 1177px;
+          background: #5bcce3c5;
+        }
+        .cubocontenedor3{
+          height: 85px;
+          width: 1177px;
+          background: #3a85ffc5;
+        }
+        .cubocontenedor4{
+          height: 100px;
+          width: 1177px;
+          background: #246e31c5;
+        }
+        .cubocontenedor5{
+          height: 120px;
+          width: 1177px;
+          background: #600101c5;
+        }
+        .cubocontenedor6{
+          height: 120px;
+          width: 1200px;
+          background: #9ce577c5;
+        }
+        
+        .parrafo1{
+          height: 250px;
+          width:177px;
+          text-align: justify;
+          font-family: "Quicksand", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 400;
+          font-style: normal;
+        }
+        .parrafo2{
+          height: 250px;
+          width:177px;
+          text-align: justify;
+          font-family: "Quicksand", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 400;
+          font-style: normal;
+        }
+        .parrafo3{
+          height: 250px;
+          width:177px;
+          text-align: justify;
+          font-family: "Quicksand", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 400;
+          font-style: normal;
+        }
+        .parrafo4{
+          height: 250px;
+          width:177px;
+          text-align: justify;
+          color: #f2f2f2;
+          font-family: "Quicksand", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 400;
+          font-style: normal;
+        }
+        .parrafo5{
+          height: 250px;
+          width:177px;
+          text-align: justify;
+          color: #f2f2f2;
+          font-family: "Quicksand", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 400;
+          font-style: normal;
+        }
+        .parrafo6{
+          height: 250px;
+          width:177px;
+          text-align: justify;
+          font-family: "Quicksand", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 400;
+          font-style: normal;
+        }
+        
+        
+        
+        
+        
